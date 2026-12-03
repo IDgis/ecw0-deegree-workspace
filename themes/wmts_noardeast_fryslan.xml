@@ -25,6 +25,13 @@
         <Theme>
             <Identifier>DNF</Identifier>
             <d:Title>Luchtfoto Dantumadiel en Noardeast-Fryslân</d:Title>
+            <Layer>DNF_2026</Layer>
+            <Layer>DNF_2025</Layer>
+            <Layer>DNF_2024</Layer>
+            <Layer>DNF_2023</Layer>
+            <Layer>DNF_2022</Layer>
+            <Layer>DNF_2021</Layer>
+            <Layer>DNF_2020</Layer>
             <Layer>DNF_2019</Layer>
             <Layer>DNF_2018</Layer>
             <Layer>DNF_2017</Layer>
