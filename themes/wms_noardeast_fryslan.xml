@@ -50,6 +50,41 @@
 
         <!-- Dantumadiel en Noardeast-Fryslân -->
         <Theme>
+            <Identifier>DNF_2026</Identifier>
+            <d:Title>Luchtfoto Dantumadiel en Noardeast-Fryslân 2026</d:Title>
+            <Layer>DNF_2026</Layer>
+        </Theme>
+        <Theme>
+            <Identifier>DNF_2025</Identifier>
+            <d:Title>Luchtfoto Dantumadiel en Noardeast-Fryslân 2025</d:Title>
+            <Layer>DNF_2025</Layer>
+        </Theme>
+        <Theme>
+            <Identifier>DNF_2024</Identifier>
+            <d:Title>Luchtfoto Dantumadiel en Noardeast-Fryslân 2024</d:Title>
+            <Layer>DNF_2024</Layer>
+        </Theme>
+        <Theme>
+            <Identifier>DNF_2023</Identifier>
+            <d:Title>Luchtfoto Dantumadiel en Noardeast-Fryslân 2023</d:Title>
+            <Layer>DNF_2023</Layer>
+        </Theme>
+        <Theme>
+            <Identifier>DNF_2022</Identifier>
+            <d:Title>Luchtfoto Dantumadiel en Noardeast-Fryslân 2022</d:Title>
+            <Layer>DNF_2022</Layer>
+        </Theme>
+        <Theme>
+            <Identifier>DNF_2021</Identifier>
+            <d:Title>Luchtfoto Dantumadiel en Noardeast-Fryslân 2021</d:Title>
+            <Layer>DNF_2021</Layer>
+        </Theme>
+        <Theme>
+            <Identifier>DNF_2020</Identifier>
+            <d:Title>Luchtfoto Dantumadiel en Noardeast-Fryslân 2020</d:Title>
+            <Layer>DNF_2020</Layer>
+        </Theme>
+        <Theme>
             <Identifier>DNF_2019</Identifier>
             <d:Title>Luchtfoto Dantumadiel en Noardeast-Fryslân 2019</d:Title>
             <Layer>DNF_2019</Layer>

@@ -56,6 +56,48 @@
 
     <!-- Dantumadiel en Noardeast-Fryslân -->
     <TileLayer>
+        <l:Name>DNF_2026</l:Name>
+        <d:Title>Luchtfoto Dantumadiel en Noardeast-Fryslân 2026</d:Title>
+        <s:CRS>EPSG:28992</s:CRS>
+        <TileDataSet tileStoreId="Noardeast_Fryslan">DNF_2026</TileDataSet>
+    </TileLayer>
+    <TileLayer>
+        <l:Name>DNF_2025</l:Name>
+        <d:Title>Luchtfoto Dantumadiel en Noardeast-Fryslân 2025</d:Title>
+        <s:CRS>EPSG:28992</s:CRS>
+        <TileDataSet tileStoreId="Noardeast_Fryslan">DNF_2025</TileDataSet>
+    </TileLayer>
+    <TileLayer>
+        <l:Name>DNF_2024</l:Name>
+        <d:Title>Luchtfoto Dantumadiel en Noardeast-Fryslân 2024</d:Title>
+        <s:CRS>EPSG:28992</s:CRS>
+        <TileDataSet tileStoreId="Noardeast_Fryslan">DNF_2024</TileDataSet>
+    </TileLayer>
+    <TileLayer>
+        <l:Name>DNF_2023</l:Name>
+        <d:Title>Luchtfoto Dantumadiel en Noardeast-Fryslân 2023</d:Title>
+        <s:CRS>EPSG:28992</s:CRS>
+        <TileDataSet tileStoreId="Noardeast_Fryslan">DNF_2023</TileDataSet>
+    </TileLayer>
+    <TileLayer>
+        <l:Name>DNF_2022</l:Name>
+        <d:Title>Luchtfoto Dantumadiel en Noardeast-Fryslân 2022</d:Title>
+        <s:CRS>EPSG:28992</s:CRS>
+        <TileDataSet tileStoreId="Noardeast_Fryslan">DNF_2022</TileDataSet>
+    </TileLayer>
+    <TileLayer>
+        <l:Name>DNF_2021</l:Name>
+        <d:Title>Luchtfoto Dantumadiel en Noardeast-Fryslân 2021</d:Title>
+        <s:CRS>EPSG:28992</s:CRS>
+        <TileDataSet tileStoreId="Noardeast_Fryslan">DNF_2021</TileDataSet>
+    </TileLayer>
+    <TileLayer>
+        <l:Name>DNF_2020</l:Name>
+        <d:Title>Luchtfoto Dantumadiel en Noardeast-Fryslân 2020</d:Title>
+        <s:CRS>EPSG:28992</s:CRS>
+        <TileDataSet tileStoreId="Noardeast_Fryslan">DNF_2020</TileDataSet>
+    </TileLayer>
+    <TileLayer>
         <l:Name>DNF_2019</l:Name>
         <d:Title>Luchtfoto Dantumadiel en Noardeast-Fryslân 2019</d:Title>
         <s:CRS>EPSG:28992</s:CRS>
